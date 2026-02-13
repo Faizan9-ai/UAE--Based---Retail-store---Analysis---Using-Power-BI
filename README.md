@@ -26,71 +26,85 @@ Branch-level inefficiencies (returns, loss orders, weak profit contribution)
 This dashboard helps stakeholders answer where profit is leaking and why.
 
  Key Stakeholder Questions Answered
- Page 1: Overview (Profit & Margin Intelligence)
+ 
+ 
+## Page 1: Overview (Profit & Margin Intelligence)
 
-What is the total sales and total profit for the selected period?
+1. What is the total sales and total profit for the selected period?
 
-What is the overall profit margin %?
+2. What is the overall profit margin %?
 
-How many total orders were placed?
+3. How many total orders were placed?
 
-How many returned orders occurred and what is the return rate %?
+4. How many returned orders occurred and what is the return rate %?
 
-How many loss orders exist?
+5. How many loss orders exist?
 
-Which sub-categories contribute most profit (Top 10)?
+6. Which sub-categories contribute most profit (Top 10)?
 
-Which sub-categories are loss-making and creating profit leakage?
+7. Which sub-categories are loss-making and creating profit leakage?
 
-Which branches contribute the highest profit?
+8. Which branches contribute the highest profit?
 
- Page 2: Profit Return Leak Analysis
 
-How is the return rate trending month over month?
+ 
+ ## Page 2: Profit Return Leak Analysis
 
-What are the top return reasons driving returns?
+1. How is the return rate trending month over month?
 
-Which branches have the highest return rate %?
+2. What are the top return reasons driving returns?
 
-Which sub-categories are responsible for the highest loss orders?
+3. Which branches have the highest return rate %?
 
-What is the distribution of return reasons (percentage contribution)?
+4. Which sub-categories are responsible for the highest loss orders?
 
- Page 3: Discount & Profit Leak Root Cause
+5 What is the distribution of return reasons (percentage contribution)?
 
-How do sales and discount % trend over time?
 
-Which categories contribute the highest discount amount?
+ 
+ 
+ ## Page 3: Discount & Profit Leak Root Cause
 
-What is the relationship between Avg Discount % vs Total Profit by sub-category?
+1. How do sales and discount % trend over time?
 
-Which discount bucket (0–5%, 5–10%, 10–15%, 15–20%, 20%+) creates the highest loss orders?
+2. Which categories contribute the highest discount amount?
 
-How do sales and profit margin behave across discount buckets?
+3. What is the relationship between Avg Discount % vs Total Profit by sub-category?
 
-Which discount range looks optimal for sales while maintaining profitability?
+4. Which discount bucket (0–5%, 5–10%, 10–15%, 15–20%, 20%+) creates the highest loss orders?
+
+5. How do sales and profit margin behave across discount buckets?
+
+6. Which discount range looks optimal for sales while maintaining profitability?
+
+
 
 📊 KPIs Included
 
-Total Sales (AED)
+1. Total Sales (AED)
 
-Total Profit (AED)
+2. Total Profit (AED)
+ 
+3.Profit Margin %
 
-Profit Margin %
+4.Total Orders
 
-Total Orders
+5.Returned Orders
 
-Returned Orders
+6.Return Rate %
 
-Return Rate %
+7.Loss Orders
 
-Loss Orders
+8.Avg Discount %
 
-Avg Discount %
+9.Total Discount Amount (AED)
 
-Total Discount Amount (AED)
 
-📈 Dashboard Pages
+
+
+## Dashboard Pages
+
+
 1) Overview Dashboard
 
 Focus: High-level retail performance + profit leakage signals
@@ -105,6 +119,8 @@ Top 10 Profit Sub-categories
 Loss-making Sub-categories
 
 Branch-wise Profit Contribution
+
+
 
 2) Profit Return Leak Analysis
 
@@ -121,6 +137,9 @@ Loss Orders by Sub-category
 
 Return Reason Distribution (Donut)
 
+
+
+
 3) Discount & Profit Leak Root Cause
 
 Focus: Discount-driven profit loss and root causes
@@ -136,7 +155,10 @@ Loss Orders by Discount Bucket
 
 Sales & Profit Margin by Discount Bucket (Combo)
 
-🛠 Tools & Technologies
+
+
+
+## 🛠 Tools & Technologies
 
 Power BI Desktop
 
@@ -148,7 +170,11 @@ Power Query (Data Cleaning + Transformation)
 
 Interactive Slicers (MonthYear, Branch)
 
-🔥 Key Features
+
+
+
+
+## 🔥 Key Features
 
 Fully interactive dashboards with slicers
 
@@ -165,18 +191,21 @@ Discount impact
 Branch-level performance comparison
 
 
-Business Impact (What this dashboard enables)
+
+
+
+## Business Impact (What this dashboard enables)
 
 This dashboard enables stakeholders to:
 
-Detect loss-making product segments
+1.Detect loss-making product segments
 
-Reduce return-driven profit leakage
+2.Reduce return-driven profit leakage
 
-Identify branches with operational issues
+3.Identify branches with operational issues
 
-Optimize discount strategies for profitability
+4.Optimize discount strategies for profitability
 
-Improve margin decision-making using data
+5.Improve margin decision-making using data
 
-Profit leakage identification through loss-making segments
+6.Profit leakage identification through loss-making segments
