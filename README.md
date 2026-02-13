@@ -25,7 +25,22 @@ Branch-level inefficiencies (returns, loss orders, weak profit contribution)
 
 This dashboard helps stakeholders answer where profit is leaking and why.
 
- Key Stakeholder Questions Answered
+
+## Data Storage & Modeling (PostgreSQL)
+
+This project uses PostgreSQL as the backend analytics database. The raw retail CSV files were loaded into PostgreSQL and modeled into a clean star-schema style structure:
+
+fact_orders (100K rows)
+
+fact_returns
+
+dim_products
+
+dim_customers
+
+Power BI connects directly to PostgreSQL for reporting and data refresh, enabling scalable querying and real-world BI workflow simulation.
+
+ ### Key Stakeholder Questions Answered
  
  
 ## Page 1: Overview (Profit & Margin Intelligence)
