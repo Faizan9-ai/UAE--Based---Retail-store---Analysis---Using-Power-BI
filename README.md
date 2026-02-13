@@ -1,4 +1,4 @@
-UAE Retail Profit Leak & Margin Intelligence Dashboard (Power BI)
+#                                        UAE Retail Profit Leak & Margin Intelligence Dashboard (Power BI)
 📌 Project Overview
 
 This project is an end-to-end Power BI analytics solution designed to help retail stakeholders identify profit leakage, monitor return behavior, and analyze the impact of discounting on profitability across UAE branches and product categories.
